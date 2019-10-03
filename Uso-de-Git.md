@@ -1,4 +1,5 @@
 # Conociendo uso de Git
+![Mitad del Mundo](https://raw.githubusercontent.com/alexander-jm11/programacion-1920/master/mitaddelmundo.jpg)
 ## Listado de comandos especiales:
 * git clone: _Direccion de repositorio_
 * git add .: _Agregar comandos_
