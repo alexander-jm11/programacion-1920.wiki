@@ -15,4 +15,4 @@
 j
 
 j
-<center>https://josefranciscoochoa1102.files.wordpress.com/2012/07/2680367717_7fd8311831.jpg</center>
+<centrar>https://josefranciscoochoa1102.files.wordpress.com/2012/07/2680367717_7fd8311831.jpg</centrar>
