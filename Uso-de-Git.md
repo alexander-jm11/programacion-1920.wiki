@@ -22,3 +22,12 @@ j
 <p align="center">
   <img src="https://josefranciscoochoa1102.files.wordpress.com/2012/07/2680367717_7fd8311831.jpg" width="100" />
 </p>
+# Universidad Técnica Particular de Loja
+**Nombre:** Gilmar Alexander Jiménez Medina
+**Fecha:** 08/04/2021
+**Aula:** “A”
+**Prof:** Ing. Rene Rolando Elizalde Solano
+**Tema:** 
+## TIPOS DE DIAGRAMA UML
+-> TIPOS DE DIAGRAMA <-
+## Diagramas estructurales
