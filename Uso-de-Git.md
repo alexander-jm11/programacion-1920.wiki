@@ -9,9 +9,5 @@
 * git status: _Listar los archivos del proyecto_
 * git pull: _Actualizar cambios que esta en el servidor_
 
-<img src="https://josefranciscoochoa1102.files.wordpress.com/2012/07/2680367717_7fd8311831.jpg" width="100">
+                        <img src="https://josefranciscoochoa1102.files.wordpress.com/2012/07/2680367717_7fd8311831.jpg" width="100">
 
-DFDFGFGF
-GHVHGFHGGCGF
-FHGHG
- <center><img src="https://josefranciscoochoa1102.files.wordpress.com/2012/07/2680367717_7fd8311831.jpg" ...></center>
