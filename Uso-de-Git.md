@@ -9,4 +9,4 @@
 * git status: _Listar los archivos del proyecto_
 * git pull: _Actualizar cambios que esta en el servidor_
 
-<img src="https://raw.githubusercontent.com/alexander-jm11/programacion-1920/master/mitaddelmundo.jpg" width="100">
+<img src="https://raw.githubusercontent.com/alexander-jm11/programacion-1920/master/Utpl.jpg" width="100">
